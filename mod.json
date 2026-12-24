@@ -1,0 +1,13 @@
+
+{
+    "geode": "v6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "upbeat.auto-deco",
+    "name": "Upbeat Auto Deco",
+    "version": "v1.0.0",
+    "developer": "UpbeatisgoodGD",
+    "description": "Automatic decoration tools",
+    "dependencies": {}
+}
