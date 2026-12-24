@@ -10,6 +10,9 @@ class $modify(UpbeatEditorLayer, LevelEditorLayer) {
             return false;
         }
 
+    
+log::info("Upbeat Auto Deco: Editor opened!");
+
         auto button = CCMenuItemSpriteExtra::create(
             CCSprite::createWithSpriteFrameName("GJ_editBtn_001.png"),
             this,
